@@ -1,0 +1,12 @@
+# Local PostgreSQL 16 + PostGIS. Skip this if you use a cloud database (Neon) instead.
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: civic
+      POSTGRES_PASSWORD: civic
+      POSTGRES_DB: civic
+    ports: ["5432:5432"]
+    volumes: [civic_pgdata:/var/lib/postgresql/data]
+volumes:
+  civic_pgdata:

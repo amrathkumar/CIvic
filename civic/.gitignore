@@ -1,0 +1,17 @@
+# secrets and local config
+.env
+.env.local
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# node
+node_modules/
+dist/
+# runtime data and trained weights (large or private)
+backend/uploads/
+backend/models/*.pt
+ml/datasets/
+ml/runs/
+*.pt

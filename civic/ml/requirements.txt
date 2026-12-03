@@ -1,0 +1,6 @@
+# Colab and Kaggle already have PyTorch with CUDA. Locally, install PyTorch first from https://pytorch.org
+ultralytics>=8.3
+torch>=2.3
+torchvision>=0.18
+scikit-learn>=1.4
+pillow>=10.4
