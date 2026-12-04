@@ -9,13 +9,8 @@ from .security import hash_password
 
 # (min lng, min lat, max lng, max lat): four quadrants over Mysuru, matching the prototype.
 # Replace these with the real ward boundaries (import a GeoJSON/shapefile) for production.
-WARDS = {
-    "Ward 1 North-West": (76.60, 12.295, 76.64, 12.33),
-    "Ward 2 North-East": (76.64, 12.295, 76.68, 12.33),
-    "Ward 3 South-West": (76.60, 12.26, 76.64, 12.295),
-    "Ward 4 South-East": (76.64, 12.26, 76.68, 12.295),
-}
-OFFICIALS = [("R. Kumar", "ward1"), ("S. Naik", "ward2"), ("A. Fernandes", "ward3"), ("M. Hegde", "ward4")]
+WARDS = {}
+OFFICIALS = []
 
 
 def box(x1, y1, x2, y2):
